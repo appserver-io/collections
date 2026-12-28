@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Collections;
 
-use AppserverIo\Lang\Object;
+use AppserverIo\Lang\Objct;
 use AppserverIo\Lang\Strng;
 use AppserverIo\Lang\Flt;
 use AppserverIo\Lang\Integer;
@@ -36,7 +36,7 @@ use AppserverIo\Lang\NullPointerException;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-abstract class AbstractCollection extends Object implements CollectionInterface, \IteratorAggregate
+abstract class AbstractCollection extends Objct implements CollectionInterface, \IteratorAggregate
 {
 
     /**
@@ -61,6 +61,7 @@ abstract class AbstractCollection extends Object implements CollectionInterface,
      * @return \AppserverIo\Collections\Iter Holds the Iter object
      * @see \AppserverIo\Collections\IteratorAggregate::getIterator()
      */
+    #[\ReturnTypeWillChange]
     public function getIterator()
     {
         return new Iter($this->items);
@@ -102,7 +103,7 @@ abstract class AbstractCollection extends Object implements CollectionInterface,
             throw new NullPointerException('Passed key is null');
         }
         // check if a primitive datatype is passed
-        if (is_integer($key) || is_string($key) || is_double($key) || is_bool($key)) {
+        if (is_int($key) || is_string($key) || is_float($key) || is_bool($key)) {
             // return the value for the passed key, if it exists
             if (isset($this->items[$key])) {
                 return $this->items[$key];
@@ -154,7 +155,7 @@ abstract class AbstractCollection extends Object implements CollectionInterface,
             throw new NullPointerException('Passed key is null');
         }
         // check if a primitive datatype is passed
-        if (is_integer($key) || is_string($key) || is_double($key) || is_bool($key)) {
+        if (is_int($key) || is_string($key) || is_float($key) || is_bool($key)) {
             // return TRUE if a value for the passed key exists, else FALSE
             return isset($this->items[$key]);
         }
@@ -246,7 +247,7 @@ abstract class AbstractCollection extends Object implements CollectionInterface,
             throw new NullPointerException('Passed key is null');
         }
         // check if a primitive datatype is passed
-        if (is_integer($key) || is_string($key) || is_double($key) || is_bool($key)) {
+        if (is_int($key) || is_string($key) || is_float($key) || is_bool($key)) {
             if (isset($this->items[$key])) {
                 // remove the item
                 unset($this->items[$key]);

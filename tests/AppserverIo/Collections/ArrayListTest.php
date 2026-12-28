@@ -30,7 +30,7 @@ namespace AppserverIo\Collections;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class ArrayListTest extends \PHPUnit_Framework_TestCase
+class ArrayListTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -72,7 +72,7 @@ class ArrayListTest extends \PHPUnit_Framework_TestCase
     public function testAddNullWithException()
     {
         // set the excpected exception
-        $this->setExpectedException('\AppserverIo\Lang\NullPointerException');
+        $this->expectException('\AppserverIo\Lang\NullPointerException');
         // initialize a new ArrayList
         $list = new ArrayList();
         // try to add a null value

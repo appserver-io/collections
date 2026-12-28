@@ -30,7 +30,7 @@ namespace AppserverIo\Collections;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class TreeMapTest extends \PHPUnit_Framework_TestCase
+class TreeMapTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -102,7 +102,7 @@ class TreeMapTest extends \PHPUnit_Framework_TestCase
      */
     public function testDeleteWithException()
     {
-        $this->setExpectedException('\AppserverIo\Collections\IndexOutOfBoundsException');
+        $this->expectException('\AppserverIo\Collections\IndexOutOfBoundsException');
         // initialize a new TreeMap
         $map = new TreeMap();
         // try to remove a not existing object from the TreeMap
