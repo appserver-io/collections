@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Collections;
 
-use AppserverIo\Lang\Object;
+use AppserverIo\Lang\Objct;
 
 /**
  * This class implements static methods that can be used
@@ -32,7 +32,7 @@ use AppserverIo\Lang\Object;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class CollectionUtils extends Object
+class CollectionUtils extends Objct
 {
 
     /**

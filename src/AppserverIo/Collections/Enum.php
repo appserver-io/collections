@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Collections;
 
-use AppserverIo\Lang\Object;
+use AppserverIo\Lang\Objct;
 
 /**
  * Interface for lists of objects that can be returned in sequence.
@@ -33,7 +33,7 @@ use AppserverIo\Lang\Object;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class Enum extends Object implements EnumerationInterface
+class Enum extends Objct implements EnumerationInterface
 {
 
     /**

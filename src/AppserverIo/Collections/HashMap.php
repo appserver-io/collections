@@ -85,7 +85,7 @@ class HashMap extends AbstractMap
             throw new NullPointerException('Passed key is null');
         }
         // check if a primitive datatype is passed
-        if (is_integer($key) || is_string($key) || is_double($key) || is_bool($key)) {
+        if (is_int($key) || is_string($key) || is_float($key) || is_bool($key)) {
             // add the item to the array
             $this->items[$key] = $object;
             // and return

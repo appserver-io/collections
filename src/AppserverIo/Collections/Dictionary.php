@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Collections;
 
-use AppserverIo\Lang\Object;
+use AppserverIo\Lang\Objct;
 use AppserverIo\Lang\ClassCastException;
 use AppserverIo\Lang\NullPointerException;
 
@@ -36,7 +36,7 @@ use AppserverIo\Lang\NullPointerException;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class Dictionary extends Object implements SetInterface
+class Dictionary extends Objct implements SetInterface
 {
 
     /**

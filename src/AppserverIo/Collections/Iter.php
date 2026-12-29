@@ -20,7 +20,7 @@
 
 namespace AppserverIo\Collections;
 
-use AppserverIo\Lang\Object;
+use AppserverIo\Lang\Objct;
 
 /**
  * This class is the default implementation of a Iterator
@@ -32,7 +32,7 @@ use AppserverIo\Lang\Object;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class Iter extends Object implements \Iterator
+class Iter extends Objct implements \Iterator
 {
 
     /**
@@ -63,6 +63,7 @@ class Iter extends Object implements \Iterator
      *
      * @return mixed Holds the first value of the internal array
      */
+    #[\ReturnTypeWillChange]
     public function rewind()
     {
         return reset($this->arr);
@@ -73,6 +74,7 @@ class Iter extends Object implements \Iterator
      *
      * @return mixed The actual entry of the internal array
      */
+    #[\ReturnTypeWillChange]
     public function current()
     {
         return current($this->arr);
@@ -83,6 +85,7 @@ class Iter extends Object implements \Iterator
      *
      * @return mixed The key of actual entry of the internal array
      */
+    #[\ReturnTypeWillChange]
     public function key()
     {
         return key($this->arr);
@@ -93,6 +96,7 @@ class Iter extends Object implements \Iterator
      *
      * @return mixed The next entry of the internal array
      */
+    #[\ReturnTypeWillChange]
     public function next()
     {
         return next($this->arr);
@@ -104,6 +108,7 @@ class Iter extends Object implements \Iterator
      *
      * @return boolean TRUE if there is a actual entry in the internal array, else FALSE
      */
+    #[\ReturnTypeWillChange]
     public function valid()
     {
         return $this->current() !== false;

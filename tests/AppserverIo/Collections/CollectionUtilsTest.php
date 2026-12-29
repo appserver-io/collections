@@ -30,7 +30,7 @@ namespace AppserverIo\Collections;
  * @link      https://github.com/appserver-io/collections
  * @link      http://www.appserver.io
  */
-class CollectionUtilsTest extends \PHPUnit_Framework_TestCase
+class CollectionUtilsTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -46,7 +46,7 @@ class CollectionUtilsTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->list = new ArrayList();
         $this->list->add("Albert");
@@ -64,7 +64,7 @@ class CollectionUtilsTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function tearDown()
+    public function tearDown(): void
     {
         $this->list = null;
     }

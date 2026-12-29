@@ -58,7 +58,7 @@ class TreeMap extends AbstractMap implements SortedMapInterface
      *
      * @throws \AppserverIo\Lang\ClassCastException Is thrown if the parameter items is not of type array
      */
-    public function __construct(ComparatorInterface $comparator = null, $items = array())
+    public function __construct(?ComparatorInterface $comparator = null, $items = array())
     {
         // parent constructor to ensure property preset
         parent::__construct();
@@ -98,7 +98,7 @@ class TreeMap extends AbstractMap implements SortedMapInterface
             throw new NullPointerException('Passed key is null');
         }
         // check if a primitive datatype is passed
-        if (is_integer($key) || is_string($key) || is_double($key) || is_bool($key)) {
+        if (is_int($key) || is_string($key) || is_float($key) || is_bool($key)) {
             // add the passed object to the internal array
             $this->items[$key] = $object;
             // sort the instance
